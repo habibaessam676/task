@@ -1,0 +1,26 @@
+﻿<!DOCTYPE html>
+<html>
+<body>
+<style>
+.click{
+background-color:gray;
+padding: 10px;
+margin-right: 1100px;
+color:white;
+}
+</style>
+<h1>JavaScript HTML Events</h1>
+<h2>Task 3:</h2>
+<p>Click "Try it" to execute the displayDate() function.</p>
+<button class="click" id="myBtn">Try it</button>
+<p id="demo"></p>
+<br>
+<a href="task5.html">Task 5 →</a>
+<script>
+document.getElementById("myBtn").onclick = displayDate;
+function displayDate() {
+document.getElementById("demo").innerHTML = Date();
+}
+</script>
+</body>
+</html>

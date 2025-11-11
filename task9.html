@@ -1,0 +1,20 @@
+﻿<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript HTML Events</h1>
+<h2>Task 9:</h2>
+<div onmousedown="mDown(this)" onmouseup="mUp(this)" style="background-color:grey;width:90px;height:20px;padding:40px;">Click Me</div>
+<br>
+<a href="task10.html">Task 10 →</a>
+<script>
+function mDown(obj) {
+obj.style.backgroundColor = "lime";
+obj.innerHTML = "Release Me"
+}
+function mUp(obj) {
+obj.style.backgroundColor="red";
+obj.innerHTML="Thank You"
+}
+</script>
+</body>
+</html>

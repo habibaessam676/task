@@ -1,0 +1,20 @@
+﻿<!DOCTYPE html>
+<html>
+<body onload="checkCookies()">
+<h1>JavaScript HTML Events</h1>
+<h2>Task 5:</h2>
+<p id="demo"></p>
+<a href="task6.html">Task 6 →</a>
+<script>
+function checkCookies() {
+let text = "";
+if (navigator.cookieEnabled == true) {
+text = "Cookies are enabled.";
+} else {
+text = "Cookies are not enabled.";
+}
+document.getElementById("demo").innerHTML = text;
+}
+</script>
+</body>
+</html>
